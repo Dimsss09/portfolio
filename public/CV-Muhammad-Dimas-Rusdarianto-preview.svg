@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="794" height="1123" viewBox="0 0 794 1123" role="img" aria-label="Preview CV Muhammad Dimas Rusdarianto">
+  <rect width="794" height="1123" fill="#ffffff"/>
+  <rect x="64" y="64" width="666" height="995" fill="#ffffff"/>
+  <text x="64" y="92" fill="#2563eb" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3">CURRICULUM VITAE</text>
+  <text x="64" y="146" fill="#0f172a" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="700">Muhammad Dimas Rusdarianto</text>
+  <text x="64" y="188" fill="#2563eb" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="700">Adaptive Technology Learner &amp; Problem Solver</text>
+  <text x="64" y="225" fill="#475569" font-family="Helvetica, Arial, sans-serif" font-size="17">Email: muhammaddimasrusdarianto@gmail.com</text>
+  <line x1="64" y1="265" x2="730" y2="265" stroke="#dbeafe" stroke-width="2"/>
+
+  <text x="64" y="318" fill="#2563eb" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2">PROFILE</text>
+  <text x="64" y="358" fill="#475569" font-family="Helvetica, Arial, sans-serif" font-size="17">
+    <tspan x="64" dy="0">Saya berfokus pada pemanfaatan teknologi untuk menyelesaikan</tspan>
+    <tspan x="64" dy="28">masalah nyata, membangun sistem yang mudah dipahami, dan</tspan>
+    <tspan x="64" dy="28">menciptakan solusi yang membantu manusia.</tspan>
+  </text>
+
+  <text x="64" y="470" fill="#2563eb" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2">SKILLS</text>
+  <text x="64" y="510" fill="#0f172a" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700">
+    <tspan x="64" dy="0">Java, Kotlin, C++, Python, PHP, R, JavaScript</tspan>
+    <tspan x="64" dy="28">HTML, CSS, React, Vue, FastAPI, Django, Laravel, Postman</tspan>
+    <tspan x="64" dy="28">MySQL, MongoDB, PostgreSQL, SPARQL, Git, GitHub, Docker</tspan>
+    <tspan x="64" dy="28">Canva, Figma, Google Colab, TensorFlow, Excel, Word, PowerPoint</tspan>
+  </text>
+
+  <text x="64" y="665" fill="#2563eb" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2">FOCUS</text>
+  <text x="64" y="705" fill="#475569" font-family="Helvetica, Arial, sans-serif" font-size="17">
+    <tspan x="64" dy="0">- Secure API development and system integration</tspan>
+    <tspan x="64" dy="30">- Machine learning and data analysis</tspan>
+    <tspan x="64" dy="30">- Web application security testing</tspan>
+    <tspan x="64" dy="30">- Human-centered technology solutions</tspan>
+  </text>
+
+  <text x="64" y="850" fill="#2563eb" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2">FEATURED PROJECTS</text>
+  <text x="64" y="895" fill="#0f172a" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="700">Secure RESTful API Kepegawaian UHO</text>
+  <text x="64" y="925" fill="#475569" font-family="Helvetica, Arial, sans-serif" font-size="15">FastAPI dengan OAuth2/JWT untuk integrasi data kepegawaian yang aman.</text>
+
+  <text x="64" y="980" fill="#0f172a" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="700">Analisis Prediktif Angka Harapan Hidup</text>
+  <text x="64" y="1010" fill="#475569" font-family="Helvetica, Arial, sans-serif" font-size="15">Model ensemble learning untuk rekomendasi kebijakan kesehatan global.</text>
+
+  <text x="64" y="1065" fill="#0f172a" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="700">SecureProductApp Penetration Testing</text>
+  <text x="64" y="1095" fill="#475569" font-family="Helvetica, Arial, sans-serif" font-size="15">Pengujian keamanan aplikasi web menggunakan OWASP ZAP.</text>
+</svg>

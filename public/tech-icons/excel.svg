@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Excel logo">
+  <rect width="64" height="64" rx="16" fill="#ecfdf5"/>
+  <rect x="24" y="12" width="28" height="40" rx="4" fill="#22c55e"/>
+  <path d="M30 20h16M30 28h16M30 36h16M30 44h16" stroke="#dcfce7" stroke-width="3"/>
+  <rect x="12" y="18" width="26" height="28" rx="4" fill="#15803d"/>
+  <path d="m19 27 5 5-5 5M31 27l-5 5 5 5" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

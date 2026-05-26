@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SPARQL logo">
+  <rect width="64" height="64" rx="16" fill="#eef6ff"/>
+  <circle cx="20" cy="22" r="8" fill="#2563eb"/>
+  <circle cx="44" cy="22" r="8" fill="#38bdf8"/>
+  <circle cx="32" cy="44" r="8" fill="#0f172a"/>
+  <path d="M26 24h12M24 29l5 9M40 29l-5 9" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+</svg>

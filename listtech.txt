@@ -1,0 +1,33 @@
+
+tech skill
+1.java
+2.kotlin
+3.c++
+4.python
+5.html
+6 css
+7 postman
+8.r
+9. git
+10. canva
+11 figma
+12. mysql
+13. MongoDB
+14. PostgreSQL
+14.fastapi
+15 php
+16.owasp zap
+17.sparql
+18.docker
+19 github
+20. goggle collab
+21.TensorFlow
+22.excel
+23.word
+24.ppt
+25openclaw
+26.Django
+27.Laravel
+28.javascript
+29.react
+30.vue
