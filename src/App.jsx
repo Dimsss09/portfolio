@@ -159,12 +159,12 @@ const socialLinks = [
   },
   {
     name: "Instagram",
-    href: "https://www.instagram.com/username_kamu",
+    href: "https://www.instagram.com/dimsstrange?igsh=MXVxZ3h5MHh3dTRuag==",
     icon: "instagram",
   },
   {
     name: "GitHub",
-    href: "https://github.com/username-kamu",
+    href: "https://github.com/Dimsss09",
     icon: "github",
   },
 ];
