@@ -480,11 +480,10 @@ export default function PortfolioMuhammadDimas() {
               transition={{ duration: 0.65, delay: 0.5 }}
               className="max-w-2xl text-base leading-7 text-slate-600 sm:text-lg sm:leading-8"
             >
-              Saya tidak ingin membatasi diri pada satu spesialisasi yang
-              sempit, karena teknologi terus berkembang dan menuntut proses
-              belajar yang berkelanjutan. Saya berfokus pada pemanfaatan
-              teknologi untuk menyelesaikan masalah nyata, membangun sistem yang
-              mudah dipahami, dan menciptakan solusi yang membantu manusia.
+              Saya senang mempelajari teknologi yang relevan untuk memahami
+              kebutuhan pengguna dan menyelesaikan masalah nyata. Fokus saya
+              adalah membangun solusi yang mudah dipahami, bermanfaat, dan dapat
+              membantu manusia bekerja dengan lebih baik.
             </motion.p>
           </div>
 

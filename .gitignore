@@ -6,6 +6,9 @@ dist/
 dist-ssr/
 *.tsbuildinfo
 
+# Accidental nested project/repository folder
+portfolio/
+
 # Environment files
 .env
 .env.*
